@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Project 08 Home Screen",
+    "slug": "project-08-home-screen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"]
+  }
+}
