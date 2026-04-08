@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Project 07 Signup Form",
+    "slug": "project-07-signup-form",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"]
+  }
+}
